@@ -1,4 +1,4 @@
-# Program Linear Search untuk mencari huruf "a" dalam kata "aizat"
+# Program Sequential Search untuk mencari huruf "a" dalam kata "aizat"
 
 kata = "aizat"
 cari = "a"
